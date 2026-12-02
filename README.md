@@ -54,4 +54,5 @@
 
 [![Git](https://img.shields.io/badge/Git-F05033?logo=git&logoColor=fff)](#)
 [![AWS](https://custom-icon-badges.demolab.com/badge/AWS-%23FF9900.svg?logo=aws&logoColor=white)](#)
+[![GCP](https://img.shields.io/badge/GCP-4285F4?logo=googlecloud&logoColor=fff)](#)
 [![Docker](https://img.shields.io/badge/Docker-0db7ed?logo=docker&logoColor=fff)](#)
